@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AISA Leadership Structure Proposal 2026–27</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0f172a',
+                            gold: '#d97706',
+                            blue: '#2563eb',
+                            light: '#f8fafc',
+                            gray: '#64748b'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .watermark {
+            background-image: repeating-linear-gradient(45deg, #f1f5f9 25%, transparent 25%, transparent 75%, #f1f5f9 75%, #f1f5f9), repeating-linear-gradient(45deg, #f1f5f9 25%, #ffffff 25%, #ffffff 75%, #f1f5f9 75%, #f1f5f9);
+            background-position: 0 0, 10px 10px;
+            background-size: 20px 20px;
+        }
+        .hero-pattern {
+            background-color: #0f172a;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231e293b' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        /* Print styles for PDF generation */
+        @media print {
+            body { background: white; color: black; }
+            .no-print { display: none; }
+            .break-inside-avoid { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur border-b border-slate-200 shadow-sm no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-brand-navy font-bold text-xl tracking-tight">AISA <span class="text-brand-gray font-normal">Leadership 2026–27</span></span>
+                    <span class="ml-4 px-2 py-1 bg-amber-100 text-amber-800 text-xs font-bold uppercase rounded-full tracking-wide">Discussion Draft</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#rationale" class="text-slate-500 hover:text-brand-blue transition">Rationale</a>
+                    <a href="#structure" class="text-slate-500 hover:text-brand-blue transition">Structure</a>
+                    <a href="#charter" class="text-slate-500 hover:text-brand-blue transition">Authority Charter</a>
+                    <a href="#matrix" class="text-slate-500 hover:text-brand-blue transition">Decision Matrix</a>
+                    <a href="#staff" class="text-slate-500 hover:text-brand-blue transition">Staff Guide</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero-pattern text-white pt-32 pb-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block mb-4 px-4 py-1.5 rounded-full border border-slate-600 bg-slate-800/50 text-sm font-medium text-slate-300">
+                Strategic Proposal
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-6 font-serif">
+                Title Structure & Authority
+            </h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                Clarifying leadership responsibility, strengthening instructional coherence, and ensuring alignment with ADEK and accreditation expectations.
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="#rationale" class="bg-white text-brand-navy px-6 py-3 rounded-lg font-semibold hover:bg-brand-gold hover:text-white transition shadow-lg">Read the Proposal</a>
+                <a href="#feedback" class="bg-transparent border border-slate-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-slate-800 transition">Give Feedback</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+
+        <!-- Rationale Section -->
+        <section id="rationale" class="scroll-mt-24">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="md:col-span-1">
+                    <h2 class="text-2xl font-bold text-brand-navy mb-4 border-l-4 border-brand-gold pl-4">The Context</h2>
+                    <p class="text-sm text-slate-500">This proposal is not about hierarchy or status. It is about clarity, coherence, and professional trust.</p>
+                </div>
+                <div class="md:col-span-2 prose prose-slate max-w-none">
+                    <p class="text-lg text-slate-700">
+                        This document proposes a revised leadership title and authority structure for the 2026–27 school year. 
+                        The conversation emerged from a need to ensure AISA’s leadership titles clearly communicate <strong>responsibility</strong>, <strong>ownership</strong>, and <strong>schoolwide authority</strong> for teaching and learning systems.
+                    </p>
+                    <div class="bg-blue-50 p-6 rounded-xl border border-blue-100 my-6">
+                        <h3 class="text-blue-900 font-bold text-lg mb-2"><i class="fas fa-bullseye text-blue-500 mr-2"></i> Core Objectives</h3>
+                        <ul class="space-y-2 text-blue-800">
+                            <li><i class="fas fa-check text-blue-400 mr-2"></i>Clarify ownership of schoolwide learning systems.</li>
+                            <li><i class="fas fa-check text-blue-400 mr-2"></i>Align leadership language with ADEK inspection expectations.</li>
+                            <li><i class="fas fa-check text-blue-400 mr-2"></i>Reduce duplication and informal negotiation.</li>
+                            <li><i class="fas fa-check text-blue-400 mr-2"></i>Use the title "Head of" to accurately reflect responsibility for system design and assurance.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Structure Visualizer -->
+        <section id="structure" class="scroll-mt-24">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brand-navy">Proposed Leadership Architecture</h2>
+                <p class="text-slate-600 mt-2">Distinguishing between Strategic Oversight and System Design</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- SLT Card -->
+                <div class="bg-white rounded-2xl shadow-lg border-t-4 border-brand-navy overflow-hidden flex flex-col h-full">
+                    <div class="p-6 bg-slate-50 border-b border-slate-100">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-xl font-bold text-brand-navy">Senior Leadership Team (SLT)</h3>
+                            <i class="fas fa-chess-king text-slate-300 text-2xl"></i>
+                        </div>
+                        <p class="text-xs font-bold text-slate-500 uppercase mt-1">Approval & Accountability Body</p>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center font-semibold text-slate-800"><span class="w-2 h-2 bg-brand-navy rounded-full mr-3"></span>Director</li>
+                            <li class="flex items-center font-semibold text-slate-800"><span class="w-2 h-2 bg-brand-navy rounded-full mr-3"></span>Principals</li>
+                            <li class="flex items-center font-semibold text-slate-800"><span class="w-2 h-2 bg-brand-navy rounded-full mr-3"></span>Assistant Principals</li>
+                            <li class="flex items-center font-semibold text-brand-blue"><span class="w-2 h-2 bg-brand-blue rounded-full mr-3"></span>Head of Curriculum, Teaching & Learning</li>
+                        </ul>
+                        <div class="bg-slate-50 p-4 rounded-lg text-sm text-slate-600">
+                            <strong>Function:</strong> Strategic decision-making, performance oversight, final approval of systems, and conflict resolution. SLT does <em>not</em> design systems.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Leadership Card -->
+                <div class="bg-white rounded-2xl shadow-lg border-t-4 border-brand-blue overflow-hidden flex flex-col h-full">
+                    <div class="p-6 bg-slate-50 border-b border-slate-100">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-xl font-bold text-brand-blue">Learning Leadership Team</h3>
+                            <i class="fas fa-network-wired text-blue-200 text-2xl"></i>
+                        </div>
+                        <p class="text-xs font-bold text-blue-400 uppercase mt-1">Design & Coherence Body</p>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <p class="text-sm text-slate-500 mb-4">Led by Head of Curriculum, Teaching & Learning. All K-12 positions titled "Head of..."</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-sm text-slate-700">
+                            <div class="flex items-start"><i class="fas fa-caret-right text-brand-blue mt-1 mr-2"></i>Curriculum & T&L (Lead)</div>
+                            <div class="flex items-start"><i class="fas fa-caret-right text-brand-blue mt-1 mr-2"></i>Inclusion</div>
+                            <div class="flex items-start"><i class="fas fa-caret-right text-brand-blue mt-1 mr-2"></i>Assessment & Data</div>
+                            <div class="flex items-start"><i class="fas fa-caret-right text-brand-blue mt-1 mr-2"></i>Innovation & AI</div>
+                            <div class="flex items-start"><i class="fas fa-caret-right text-brand-blue mt-1 mr-2"></i>MOE & Multilingual</div>
+                            <div class="flex items-start"><i class="fas fa-caret-right text-brand-blue mt-1 mr-2"></i>Athletics & Activities</div>
+                            <div class="flex items-start"><i class="fas fa-caret-right text-brand-blue mt-1 mr-2"></i>Programme Coordinators</div>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-sm text-blue-800 mt-6">
+                            <strong>Function:</strong> Designing frameworks, ensuring coherence, reviewing evidence. This team recommends; SLT approves.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Authority Charter -->
+        <section id="charter" class="scroll-mt-24">
+            <div class="glass-panel p-8 md:p-12 rounded-xl shadow-xl border-l-8 border-brand-navy relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10">
+                    <i class="fas fa-balance-scale text-9xl text-brand-navy"></i>
+                </div>
+                
+                <div class="mb-8">
+                    <span class="text-xs font-bold tracking-widest text-slate-400 uppercase">Governance Document</span>
+                    <h2 class="text-3xl font-serif font-bold text-brand-navy mt-1">Authority Charter: Heads & Principals</h2>
+                    <p class="text-lg text-slate-600 mt-2">Defining the One-Page Operating Agreement</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="font-bold text-brand-navy mb-4 border-b pb-2">Core Principles</h4>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0 w-8 h-8 bg-brand-navy text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">1</div>
+                                <div>
+                                    <strong class="block text-slate-800">System before Silo</strong>
+                                    <span class="text-slate-600 text-sm">Approved schoolwide systems apply to all divisions. No opt-outs.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0 w-8 h-8 bg-brand-navy text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">2</div>
+                                <div>
+                                    <strong class="block text-slate-800">Design vs. Implementation</strong>
+                                    <span class="text-slate-600 text-sm">Heads design systems. Principals implement them.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0 w-8 h-8 bg-brand-navy text-white rounded-full flex items-center justify-center font-bold text-sm mr-3">3</div>
+                                <div>
+                                    <strong class="block text-slate-800">Evaluation is Protected</strong>
+                                    <span class="text-slate-600 text-sm">Heads do <strong>not</strong> evaluate staff. Principals do.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-lg border border-slate-200">
+                        <h4 class="font-bold text-brand-navy mb-4">Escalation Protocol</h4>
+                        <div class="flex flex-col space-y-4">
+                            <div class="flex items-center p-3 bg-white shadow-sm rounded border-l-4 border-green-500">
+                                <span class="text-sm font-semibold">1. Professional Dialogue</span>
+                            </div>
+                            <div class="flex justify-center"><i class="fas fa-arrow-down text-slate-300"></i></div>
+                            <div class="flex items-center p-3 bg-white shadow-sm rounded border-l-4 border-yellow-500">
+                                <span class="text-sm font-semibold">2. Clarification against Frameworks</span>
+                            </div>
+                            <div class="flex justify-center"><i class="fas fa-arrow-down text-slate-300"></i></div>
+                            <div class="flex items-center p-3 bg-white shadow-sm rounded border-l-4 border-red-500">
+                                <span class="text-sm font-semibold">3. Escalation to Director (Final)</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-center text-slate-500 mt-4 italic">"Escalation is procedural, not personal."</p>
+                    </div>
+                </div>
+
+                <!-- Heads vs Principals Comparative List -->
+                <div class="grid md:grid-cols-2 gap-0 border rounded-lg overflow-hidden">
+                    <div class="bg-blue-50 p-6 border-r border-blue-100">
+                        <h4 class="text-brand-blue font-bold mb-3 uppercase text-sm tracking-wide">Heads of Systems (Designers)</h4>
+                        <ul class="text-sm space-y-2 text-slate-700">
+                            <li><i class="fas fa-pen-fancy text-blue-400 w-5"></i> Design frameworks & non-negotiables</li>
+                            <li><i class="fas fa-users-cog text-blue-400 w-5"></i> Consult Principals on feasibility</li>
+                            <li><i class="fas fa-chart-line text-blue-400 w-5"></i> Monitor system health & consistency</li>
+                            <li><i class="fas fa-chalkboard-teacher text-blue-400 w-5"></i> Coach & support improvement</li>
+                            <li class="text-red-600 mt-4 font-medium"><i class="fas fa-times-circle w-5"></i> Do NOT line manage or evaluate</li>
+                        </ul>
+                    </div>
+                    <div class="bg-amber-50 p-6">
+                        <h4 class="text-amber-700 font-bold mb-3 uppercase text-sm tracking-wide">Divisional Principals (Implementers)</h4>
+                        <ul class="text-sm space-y-2 text-slate-700">
+                            <li><i class="fas fa-tasks text-amber-500 w-5"></i> Implement systems in context</li>
+                            <li><i class="fas fa-user-tie text-amber-500 w-5"></i> Supervise & evaluate staff</li>
+                            <li><i class="fas fa-calendar-alt text-amber-500 w-5"></i> Manage timetables & resources</li>
+                            <li><i class="fas fa-check-double text-amber-500 w-5"></i> Ensure compliance</li>
+                            <li class="text-red-600 mt-4 font-medium"><i class="fas fa-times-circle w-5"></i> Do NOT opt out of schoolwide systems</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Decision Matrix -->
+        <section id="matrix" class="scroll-mt-24">
+            <h2 class="text-3xl font-bold text-brand-navy mb-6">Decision Authority Matrix</h2>
+            
+            <div class="mb-6 flex flex-wrap gap-4 text-sm bg-white p-4 rounded-lg border shadow-sm">
+                <div class="flex items-center"><span class="w-6 h-6 rounded flex items-center justify-center bg-brand-navy text-white font-bold text-xs mr-2">D</span> <span class="font-bold">Decides</span> (Final Authority)</div>
+                <div class="flex items-center"><span class="w-6 h-6 rounded flex items-center justify-center bg-blue-100 text-brand-blue font-bold text-xs mr-2">L</span> <span class="font-bold">Leads</span> (Design & Rec)</div>
+                <div class="flex items-center"><span class="w-6 h-6 rounded flex items-center justify-center bg-amber-100 text-amber-800 font-bold text-xs mr-2">I</span> <span class="font-bold">Implements</span></div>
+                <div class="flex items-center"><span class="w-6 h-6 rounded flex items-center justify-center bg-slate-100 text-slate-500 font-bold text-xs mr-2">C</span> Consulted</div>
+                <div class="flex items-center"><span class="w-6 h-6 rounded flex items-center justify-center bg-red-100 text-red-800 font-bold text-xs mr-2">A</span> Accountable</div>
+            </div>
+
+            <div class="overflow-x-auto shadow-lg rounded-lg border border-slate-200">
+                <table class="w-full text-sm text-left text-slate-600 bg-white">
+                    <thead class="text-xs text-slate-700 uppercase bg-slate-100 border-b">
+                        <tr>
+                            <th scope="col" class="px-6 py-4 font-extrabold sticky left-0 bg-slate-100 z-10 w-1/4 shadow-sm">Decision Area</th>
+                            <th scope="col" class="px-4 py-3 text-center">Director</th>
+                            <th scope="col" class="px-4 py-3 text-center">SLT</th>
+                            <th scope="col" class="px-4 py-3 text-center bg-blue-50 text-brand-blue">Head of CTL</th>
+                            <th scope="col" class="px-4 py-3 text-center">Other Heads</th>
+                            <th scope="col" class="px-4 py-3 text-center bg-amber-50 text-amber-800">Principals</th>
+                            <th scope="col" class="px-4 py-3 text-center">Coords</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="bg-white border-b hover:bg-slate-50">
+                            <th scope="row" class="px-6 py-4 font-medium text-slate-900 sticky left-0 bg-white z-10">Schoolwide instructional frameworks</th>
+                            <td class="px-4 py-3 text-center font-bold text-red-700">A</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center font-bold bg-blue-50 text-brand-blue">D / L</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-amber-50 font-bold">I</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                        </tr>
+                        <tr class="bg-slate-50/50 border-b hover:bg-slate-50">
+                            <th scope="row" class="px-6 py-4 font-medium text-slate-900 sticky left-0 bg-slate-50 z-10">Assessment systems & data</th>
+                            <td class="px-4 py-3 text-center font-bold text-red-700">A</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-blue-50">C</td>
+                            <td class="px-4 py-3 text-center font-bold text-brand-blue">D / L</td>
+                            <td class="px-4 py-3 text-center bg-amber-50 font-bold">I</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                        </tr>
+                        <tr class="bg-white border-b hover:bg-slate-50">
+                            <th scope="row" class="px-6 py-4 font-medium text-slate-900 sticky left-0 bg-white z-10">Inclusion frameworks</th>
+                            <td class="px-4 py-3 text-center font-bold text-red-700">A</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-blue-50">C</td>
+                            <td class="px-4 py-3 text-center font-bold text-brand-blue">D / L</td>
+                            <td class="px-4 py-3 text-center bg-amber-50 font-bold">I</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                        </tr>
+                        <tr class="bg-slate-50/50 border-b hover:bg-slate-50">
+                            <th scope="row" class="px-6 py-4 font-medium text-slate-900 sticky left-0 bg-slate-50 z-10">IB Programme compliance</th>
+                            <td class="px-4 py-3 text-center font-bold text-red-700">A</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-blue-50">C</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-amber-50 font-bold">I</td>
+                            <td class="px-4 py-3 text-center font-bold text-brand-blue">D / L</td>
+                        </tr>
+                        <tr class="bg-white border-b hover:bg-slate-50 border-l-4 border-l-amber-500">
+                            <th scope="row" class="px-6 py-4 font-medium text-slate-900 sticky left-0 bg-white z-10">Staff line management & evaluation</th>
+                            <td class="px-4 py-3 text-center font-bold text-red-700">A</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-blue-50">C</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-amber-50 font-bold text-brand-navy text-lg">D / I</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                        </tr>
+                         <tr class="bg-slate-50/50 border-b hover:bg-slate-50 border-l-4 border-l-red-500">
+                            <th scope="row" class="px-6 py-4 font-medium text-slate-900 sticky left-0 bg-slate-50 z-10">Conflict Resolution (Head vs Principal)</th>
+                            <td class="px-4 py-3 text-center font-bold text-lg text-brand-navy">D</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-blue-50">C</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                            <td class="px-4 py-3 text-center bg-amber-50">C</td>
+                            <td class="px-4 py-3 text-center">C</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Staff Facing Explainer -->
+        <section id="staff" class="scroll-mt-24 bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+            <h2 class="text-3xl font-bold text-brand-navy mb-8">Staff-Facing Explainer</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="font-bold text-lg mb-4 text-slate-800">What this means for Teachers</h3>
+                    <div class="space-y-4">
+                        <div class="flex">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <p class="text-slate-600"><strong>Greater Consistency:</strong> Expectations will be clearer and stable across divisions.</p>
+                        </div>
+                        <div class="flex">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <p class="text-slate-600"><strong>Growth Focus:</strong> Feedback from Heads is for learning, not appraisal.</p>
+                        </div>
+                        <div class="flex">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <p class="text-slate-600"><strong>Clarity:</strong> Your Principal remains your sole evaluator and line manager.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-lg mb-4 text-slate-800">Myth Busting</h3>
+                    <div class="space-y-3">
+                        <div class="bg-red-50 p-3 rounded-lg border-l-4 border-red-400">
+                            <p class="font-bold text-red-800 text-sm">"Heads are here to judge teaching."</p>
+                            <p class="text-red-700 text-sm mt-1"><i class="fas fa-times mr-1"></i> Not true. Evaluation sits with Principals.</p>
+                        </div>
+                        <div class="bg-red-50 p-3 rounded-lg border-l-4 border-red-400">
+                            <p class="font-bold text-red-800 text-sm">"Divisions can choose what to adopt."</p>
+                            <p class="text-red-700 text-sm mt-1"><i class="fas fa-times mr-1"></i> Not true. Approved systems apply to all.</p>
+                        </div>
+                         <div class="bg-red-50 p-3 rounded-lg border-l-4 border-red-400">
+                            <p class="font-bold text-red-800 text-sm">"This adds layers of bureaucracy."</p>
+                            <p class="text-red-700 text-sm mt-1"><i class="fas fa-times mr-1"></i> Not true. It removes duplication and confusion.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer / Feedback -->
+        <footer id="feedback" class="bg-brand-navy text-white rounded-2xl p-12 text-center relative overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="text-2xl font-bold mb-4">Request for Input</h2>
+                <p class="text-slate-300 mb-8 max-w-2xl mx-auto">
+                    Feedback is requested on role boundaries, the design/implementation balance, and potential unintended consequences.
+                </p>
+                <button class="bg-brand-gold text-white px-8 py-3 rounded-lg font-bold hover:bg-amber-500 transition shadow-lg transform hover:-translate-y-1">
+                    Submit Feedback
+                </button>
+            </div>
+            <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+                <i class="fas fa-comments text-9xl absolute -bottom-10 -right-10"></i>
+            </div>
+        </footer>
+
+    </main>
+
+    <div class="text-center py-6 text-slate-400 text-xs no-print">
+        AISA Leadership Proposal 2026-27 | Discussion Draft | Confidential
+    </div>
+
+</body>
+</html>
